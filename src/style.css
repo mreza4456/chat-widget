@@ -1,0 +1,436 @@
+@import url('https://fonts.cdnfonts.com/css/gang-of-three');
+@import url('https://fonts.cdnfonts.com/css/super-boys');
+@import url('https://fonts.cdnfonts.com/css/anja-eliane');
+@import url('https://fonts.cdnfonts.com/css/bonus-coffee');
+@import url('https://fonts.cdnfonts.com/css/limelight-3');
+@font-face {
+  font-family: 'Metal Gothic';
+  src: url('https://mreza4456.github.io/font/metal-gothic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+:root {
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+  background-color: #fff0;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box
+}
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column-reverse
+}
+
+#notauth {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 22px;
+  text-align: center;
+  color: #fff;
+  background: #b02a2a;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / .4);
+  display: none
+}
+
+.chat-header {
+  display: flex;
+  position: absolute;
+  align-items: center;
+  gap: 8px;
+  z-index: 10;
+  top: -17px;
+  left: 30px;
+  padding: 2px;
+
+}
+
+
+.header-wrap {
+  z-index: 2;
+ background: linear-gradient(90deg,#6E1A1A 0%,#C93030 50% ,#6E1A1A 100%);
+  padding: 1.2px;
+  position: relative;
+  border-radius: 6px;
+  border: 0.2px solid #000;
+}
+.header-wrap::after{
+  content: "";
+  position: absolute;
+  border:1px solid #6E1A1A ;
+  background-color: #6498f0;
+  width: 6px;
+  height: 6px;
+  top: 50%;
+  left: -1px;
+  transform: translateX(-50%);
+  rotate: 45deg;
+  z-index: 20;
+}
+.header-wrap::before{
+  content: "";
+  position: absolute;
+  border:1px solid #6E1A1A ;
+  background-color: #6498f0;
+  width: 6px;
+  height: 6px;
+  top: 50%;
+  right: -1px;
+  transform: translateY(-50%);
+  rotate: 45deg;
+  z-index: 20;
+}
+
+
+.badge-container {
+   background: #000;
+ border-radius: 5px;
+
+  position: relative;
+  z-index: 2;
+  padding: 0px 15px;
+
+
+}
+
+.badge-container::after{
+  content: "";
+  position: absolute;
+  top: 1.5px;
+  left: 1.5px;
+  bottom: 1.5px;
+  right: 1.5px;
+ background: linear-gradient(180deg,#ff303089 0%, transparent 50%);
+  border-radius: 4px;
+  z-index: -1;
+}
+
+
+
+
+
+.chat-header span {
+  font-family: 'Metal Gothic', sans-serif;
+font-weight: bolder;
+  background: -webkit-linear-gradient(#EAF2FE, #99BEFF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+ 
+
+
+}
+
+
+.chat-bubble {
+  font-family: 'Fredoka', cursive;
+
+  padding: 2px;
+  background: #6498f0;
+  position: relative;
+
+  width: fit-content;
+  min-width: 200px;
+  max-width: 700px;
+ 
+ clip-path: polygon(17px 0px,
+      calc(100% - 17px) 0px,
+      100% 17px,
+      100% calc(100% - 17px),
+      calc(100% - 17px) 100%,
+      17px 100%,
+      0px calc(100% - 17px),
+      0px 17px);
+
+}
+.shadow-bubble2{
+  content: "";
+  position: absolute;
+
+  left: -3px;
+  right: -3px;
+  top: -2px;
+ bottom: -4px;
+  background-color: #1c1a18;
+   clip-path: polygon(17px 0px,
+      calc(100% - 17px) 0px,
+      100% 17px,
+      100% calc(100% - 17px),
+      calc(100% - 17px) 100%,
+      17px 100%,
+      0px calc(100% - 17px),
+      0px 17px);
+      z-index: -2;
+}
+
+.card-bubble {
+  position: relative;
+  width: fit-content;
+  max-width: 700px;
+
+}
+
+
+
+
+
+
+.bubble-bg {
+  background:linear-gradient(0deg,#531e22 0%,#000 100%);
+  overflow: hidden;
+  min-width: 300px;
+  position: relative;
+  padding: 3px;
+  color: #ffff;
+ clip-path: polygon(16px 0px,
+      calc(100% - 16px) 0px,
+      100% 16px,
+      100% calc(100% - 16px),
+      calc(100% - 16px) 100%,
+      16px 100%,
+      0px calc(100% - 16px),
+      0px 16px);
+}
+
+.bubble-bg::after{
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background-image:
+    linear-gradient(90deg, rgba(255,255,255,0.08) 1px, transparent 1px),
+    linear-gradient(rgba(255,255,255,0.08) 1px, transparent 1px);
+  background-size: 13px 13px;
+ 
+}
+
+.border-chat {
+  background: linear-gradient(180deg,#ff303092 0%, transparent 60%);
+  clip-path: polygon(14px 0px,
+      calc(100% - 14px) 0px,
+      100% 14px,
+      100% calc(100% - 14px),
+      calc(100% - 14px) 100%,
+      14px 100%,
+      0px calc(100% - 14px),
+      0px 14px);
+}
+
+.chat-message {
+    font-family: 'Metal Gothic', sans-serif;
+   background: -webkit-linear-gradient( #F7D1E8,#C5C6D8 );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+}
+
+
+.fade-in-up {
+  animation: fadeInUp 0.2s ease-in;
+}
+
+.fade-in-down {
+  animation: fadeInDown 0.4s ease-in;
+}
+
+
+.blackhole {
+  animation: blackhole 0.7s ease-in-out;
+}
+
+@keyframes blackhole {
+  0% {
+    transform: scale(0) rotate(0);
+
+  }
+
+  100% {
+    transform: scale(1) rotate(360);
+
+  }
+}
+
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(.95)
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1)
+  }
+}
+
+@keyframes slideInFromBottomLeft {
+  0% {
+    transform: translate(-30px, 30px) scale(.8);
+    opacity: 0
+  }
+
+  60% {
+    transform: translate(10px, -10px) scale(1.03);
+    opacity: 1
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1
+  }
+}
+
+@keyframes slideInFromBottomLeft {
+  0% {
+    transform: translate(-30px, 30px) scale(.8);
+    opacity: 0
+  }
+
+  60% {
+    transform: translate(10px, -10px) scale(1.03);
+    opacity: 1
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1
+  }
+}
+
+
+
+
+@keyframes slideInFromBottomRight {
+  0% {
+    transform: translate(40px, 40px) scale(.8);
+    opacity: 0;
+  }
+
+  60% {
+    transform: translate(-20px, -20px) scale(1.03);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInFromBottomLeft {
+  0% {
+    transform: translate(-40px, 40px) scale(.8);
+    opacity: 0;
+  }
+
+  60% {
+    transform: translate(20px, -20px) scale(1.03);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOutDown {
+  0% {
+    opacity: 1;
+    transform: translateY(0)
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(20px)
+  }
+}
+
+
+.chat-wrapper.slideInFromBottomRight {
+  animation: slideInFromBottomRight 0.5s cubic-bezier(.25, 1, .5, 1)
+}
+
+.chat-wrapper.slideInFromBottomLeft {
+  animation: slideInFromBottomLeft 0.5s cubic-bezier(.25, 1, .5, 1)
+}
+
+.chat-wrapper.fade-out {
+  animation: fadeOutDown 0.3s ease forwards
+}
+
+.chat-bubble,
+.bubble-border,
+.card-bubble {
+  max-width: 90vw;
+  word-wrap: break-word
+}
+
+.chat-message img {
+
+
+  display: inline-block;
+  vertical-align: middle;
+
+  margin: 0 3px;
+}
+
+.emote-inline {
+  display: flex;
+  height: 28px;
+
+}
+
+.emote-big {
+  height: 48px;
+
+  display: flex;
+}
+
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(.95);
+    z-index: -10;
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    z-index: 1;
+  }
+}
